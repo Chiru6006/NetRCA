@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+langgraph
+langchain
+langchain-anthropic
+langchain-openai
+sqlalchemy
+alembic
+psycopg2-binary
+redis
+qdrant-client
+pydantic
+pydantic-settings
+python-dotenv
+pytest
+pytest-asyncio
+ruff
